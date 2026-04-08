@@ -1,0 +1,12 @@
+{
+  "name": "@edtech/eval-core",
+  "version": "1.0.0",
+  "description": "Shared logic for Edtech evaluators",
+  "type": "module",
+  "main": "src/index.js",
+  "dependencies": {
+    "zod": "^4.3.6",
+    "fs-extra": "^11.3.4",
+    "@e2b/code-interpreter": "^2.4.0"
+  }
+}

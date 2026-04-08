@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Environment Variables (IMPORTANT: Do not push API keys)
+.env
+.env.local
+.env.*
+
+# Uploads and temporary files
+uploads/
+tmp/
+
+# Logs and results
+*.log
+npm-debug.log*
+jest-results.json
+.DS_Store

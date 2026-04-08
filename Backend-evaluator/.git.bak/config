@@ -1,0 +1,16 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = false
+	logallrefupdates = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/HAshUse/Backend-evaluator.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[user]
+	email = 6300798291p@gmail.com
+	name = HAshUse
+[branch "main"]
+	remote = origin
+	merge = refs/heads/main
